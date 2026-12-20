@@ -13,6 +13,8 @@ out/
 *.tsbuildinfo
 
 # Env files (NEVER commit real env files)
+.env
+.env.*
 !.env.example
 
 # Secrets & keys
@@ -52,6 +54,7 @@ Thumbs.db
 *.swo
 
 # IDE
+.vscode/settings.json
 .idea/
 *.iml
 
@@ -87,4 +90,3 @@ redesign_research/
 public/hero
 .playwright-mcp
 .serena
-config.bat
